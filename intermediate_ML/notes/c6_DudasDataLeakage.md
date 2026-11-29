@@ -50,3 +50,13 @@ En vez de perseguir un número mágico fijo, evalúalo contra estas referencias 
 - El contexto del negocio / dominio: En aplicaciones médicas, fraude o riesgo financiero, el accuracy por sí solo puede quedarse corto si hay clases desbalanceadas o si un falso positivo cuesta mucho más que un falso negativo (ahí entran métricas como precision, recall, F1 o ROC-AUC).
 
 - El techo práctico del problema: El "máximo aspirable" real viene dado por la calidad y predictibilidad de tus variables (X) y por el ruido inherente del fenómeno. A veces subir de 83 % a 86 % requiere buena ingeniería de características (feature engineering) y ajuste de hiperparámetros, y pasar de ahí puede dar rendimientos decrecientes.
+
+
+# 5. ¿Cuales son todos los tipos de Data Leakage?
+---
+El texto menciona: "There are two main types of leakage: target leakage and train-test contamination."
+Entonces ¿hay más?
+
+
+# 6. ¿Que es la ingenieria de caracteristicas?
+---
